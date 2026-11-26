@@ -28,7 +28,17 @@ The datasets used for evaluation in the paper are available for download here:
 
 If you use this code in your own work, please cite the following pre-print (or the peer reviewed paper, once available):
 
- - tba
+- Heinrichs, F. (2025). Self-Normalization for CUSUM-based Change Detection in Locally Stationary Time Series. *arXiv preprint arXiv:2509.07112*.
+
+BibTeX:
+
+    @article{heinrichs2025self,
+      title={Self-Normalization for CUSUM-based Change Detection in Locally Stationary Time Series},
+      author={Heinrichs, Florian},
+      journal={arXiv preprint arXiv:2509.07112},
+      year={2025}
+    }
+
     
 
 ### License
