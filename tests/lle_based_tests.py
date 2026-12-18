@@ -52,7 +52,7 @@ def kernel_based_tests(X: np.ndarray,
         trajectories[bw] = np.array([simulate_gaussian(n, bw / n)
                                      for _ in range(n_trajectories)])
 
-    quantile = estimate_quantile_self_norm(0.05, n_repetitions=n_trajectories)
+    quantile = estimate_quantile_self_norm(alpha, n_repetitions=n_trajectories)
 
     estimator = lambda *y: jackknife_estimator(*y)[0]
     bandwidths = bandwidth_cv(X, min_bw, max_bw, estimator, batch_axis=1)
